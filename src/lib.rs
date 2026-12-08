@@ -81,9 +81,9 @@ fn last_changed(
         return Ok(content.into());
     }
 
-    let path = match chapter.path.as_ref() {
+    let path = match chapter.source_path.as_ref() {
         None => {
-            log::trace!("Chapter has no path. Chapter: {chapter:?}");
+            log::trace!("Chapter has no source path. Chapter: {chapter:?}");
             return Ok(content.into());
         }
         Some(path) => path,
